@@ -4,6 +4,7 @@
   "description": "Cartforge CI/CD demo app",
   "main": "index.js",
   "scripts": {
+    "start": "node index.js",
     "build": "mkdir -p dist && cp index.js dist/index.js && echo 'Build complete'",
     "test": "node index.js"
   }
